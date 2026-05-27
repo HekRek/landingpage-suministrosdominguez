@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Bebas+Neue&family=Antonio:wght@400;750&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-squeeze: "Bebas Neue", "Antonio", sans-serif;
+
+  /* Suministros Domínguez Official Colors */
+  --color-brand-cyan: #008299;
+  --color-brand-cyan-hover: #006678;
+  --color-brand-cyan-light: #e6f6f8;
+  --color-brand-dark: #1e293b;
+  --color-brand-dark-hover: #0f172a;
+  --color-brand-dark-light: #f1f5f9;
+}
+
+/* Custom fade effects for smooth rendering */
+.gradient-bg-dynamic {
+  background: radial-gradient(circle at 10% 20%, rgba(243, 244, 246, 0.4) 0%, rgba(255, 255, 255, 1) 90%);
+}
+
+.glow-amber-subtle {
+  box-shadow: 0 0 40px -10px rgba(245, 158, 11, 0.15);
+}
+
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

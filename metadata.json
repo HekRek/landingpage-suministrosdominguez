@@ -1,0 +1,6 @@
+{
+  "name": "Suministros Dominguez",
+  "description": "Landing page interactiva para profesionales de la automocion y talleres, con reproductor responsive, video explicativo y quiz de ahorro desbloqueable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
